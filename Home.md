@@ -11,5 +11,5 @@ The project is build within FastShell. FastShell's scaffolding is lightweight an
 **Preview:**
 [View project](http://madsschou.com//chartcoal/app/index.html)
 
-![alt text](app/assets/img/project-screenshot.png)
+![alt text](http://madsschou.com//chartcoal/app/assets/img/project-screenshot.png)
 
